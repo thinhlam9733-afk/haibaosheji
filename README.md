@@ -4,6 +4,16 @@
 
 [查看技能源文件](SKILL.md) · [下载发行版](https://github.com/thinhlam9733-afk/haibaosheji/releases/latest) · [参与讨论](https://github.com/thinhlam9733-afk/haibaosheji/discussions)
 
+## 作品展示
+
+| <a href="examples/01-type-in-formation.png"><img src="examples/01-type-in-formation.png" alt="《字阵》海报" width="230"></a><br><strong>《字阵》</strong><br>无参考图 · 实验字图构成 | <a href="examples/02-night-broadcast.png"><img src="examples/02-night-broadcast.png" alt="《夜航电台》海报" width="230"></a><br><strong>《夜航电台》</strong><br>无参考图 · 双色专色叠印 |
+| :---: | :---: |
+| <a href="examples/03-silent-tide.png"><img src="examples/03-silent-tide.png" alt="《静潮》海报" width="230"></a><br><strong>《静潮》</strong><br>无参考图 · 纸面压印与视觉隐喻 | <a href="examples/04-paper-city.png"><img src="examples/04-paper-city.png" alt="《纸上造城》海报" width="230"></a><br><strong>《纸上造城》</strong><br>单图参考 · 继承版式与材质 |
+
+《纸上造城》以《夜航电台》为参考，沿用两色油墨、纸张颗粒和斜向构图，把唱片波纹换成折纸形成的城市轮廓。活动主题、日期和地点均为示例。
+
+[查看四张海报的完整生成提示词](examples/PROMPTS.md)
+
 ## 两种用法
 
 | 你提供什么 | 技能怎么用 |
